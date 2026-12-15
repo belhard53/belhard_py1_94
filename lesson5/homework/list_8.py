@@ -23,4 +23,23 @@ matrix = [
 
 '''
 
-#
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6], 
+    [7, 8, 9]
+]
+
+# по часовой
+a = matrix[::-1]
+a = zip(*a)
+
+# против
+b = list(zip(*matrix))[::-1]
+
+
+
+print(*a, sep='\n')
+print()
+print(*b, sep='\n')
+
+

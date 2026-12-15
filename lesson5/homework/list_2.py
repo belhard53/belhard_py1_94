@@ -5,3 +5,9 @@
 Вывести True при наличии в списке имени 'Вася'
 '''
 
+names = list(map(input, ["Введите имя: "] * 5))
+
+names.sort()
+
+print(names)
+print("Вася" in names)
