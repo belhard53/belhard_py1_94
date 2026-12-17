@@ -1,4 +1,6 @@
 
+# Для домашнего задания
+
 # библиотека по погоде с сайта https://openweathermap.org/
 # pip install pyowm
 
